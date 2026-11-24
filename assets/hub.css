@@ -41,8 +41,9 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 h1{font-size:clamp(44px,6vw,92px);word-break:keep-all;font-weight:900;line-height:.98;letter-spacing:-.045em}
 h1 .out{color:transparent;-webkit-text-stroke:1.5px var(--paper)}
 h1 .dot{color:var(--mint)}
-h1.en{font-family:var(--display);font-weight:400;font-size:clamp(64px,9.4vw,148px);line-height:.92;letter-spacing:.005em}
+h1.en{font-family:var(--display);font-weight:400;font-size:clamp(64px,9.4vw,134px);white-space:nowrap;line-height:.92;letter-spacing:.005em}
 h1.en .out{-webkit-text-stroke:2px var(--paper)}
+@media (max-width:400px){h1.en{font-size:17.5vw}}
 .sub{margin-top:32px;max-width:520px;font-size:17px;line-height:1.7;color:var(--paper-dim)}
 .sub b{color:var(--paper);font-weight:600}
 
