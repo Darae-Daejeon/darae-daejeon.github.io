@@ -1,6 +1,6 @@
 /* =========================================================
    다래 실적 대장 — 자동 생성 파일, 직접 고치지 마세요.
-   2026-11-19 · 사업 13건 · SMK 35건
+   2026-11-24 · 사업 13건 · SMK 37건
 
    새 사업은 해당 기관 저장소의 사업 폴더에 project.json 을 넣으면 자동으로 반영됩니다.
    기관·종류 설정은 data/config.json, 깃허브 폴더가 없는 사업은 data/local.json
@@ -548,6 +548,24 @@ window.DARAE = {
       "title": "불길 늦추는 에어로겔 배터리 케이스",
       "url": "kist/2026-jbnu-partnering/assets/docs/T20_SMK.jpg",
       "thumb": "kj-T20"
+    },
+    {
+      "p": "kist-jbnu-partnering-2026",
+      "no": "T21",
+      "field": "이차전지",
+      "inst": "KIST 전북분원",
+      "title": "OLED 수명 늘리는 초박막 봉지필름",
+      "url": "kist/2026-jbnu-partnering/assets/docs/T21_SMK.jpg",
+      "thumb": "kist/2026-jbnu-partnering/assets/img/kj-T21.jpg"
+    },
+    {
+      "p": "kist-jbnu-partnering-2026",
+      "no": "T22",
+      "field": "이차전지",
+      "inst": "KIST 전북분원",
+      "title": "빛 잘 통하고 습기 막는 유연 투명전극",
+      "url": "kist/2026-jbnu-partnering/assets/docs/T22_SMK.jpg",
+      "thumb": "kist/2026-jbnu-partnering/assets/img/kj-T22.jpg"
     },
     {
       "p": "kribb-bioresource-2026",
