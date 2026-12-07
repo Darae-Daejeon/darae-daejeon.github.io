@@ -1,6 +1,6 @@
 /* =========================================================
    다래 실적 대장 — 자동 생성 파일, 직접 고치지 마세요.
-   2026-12-02 · 사업 13건 · SMK 37건
+   2026-12-07 · 사업 13건 · SMK 37건
 
    새 사업은 해당 기관 저장소의 사업 폴더에 project.json 을 넣으면 자동으로 반영됩니다.
    기관·종류 설정은 data/config.json, 깃허브 폴더가 없는 사업은 data/local.json
@@ -372,27 +372,27 @@ window.DARAE = {
     {
       "p": "kist-jbnu-partnering-2026",
       "no": "T01",
-      "field": "탄소복합소재",
+      "field": "이차전지",
       "inst": "KIST 전북분원",
-      "title": "빈틈 메운 초강력 CNT 복합섬유",
+      "title": "OLED 수명 늘리는 초박막 봉지필름",
       "url": "kist/2026-jbnu-partnering/assets/docs/T01_SMK.jpg",
-      "thumb": "kj-T01"
+      "thumb": "kist/2026-jbnu-partnering/assets/img/kj-T01.jpg"
     },
     {
       "p": "kist-jbnu-partnering-2026",
       "no": "T02",
-      "field": "탄소복합소재",
+      "field": "이차전지",
       "inst": "KIST 전북분원",
-      "title": "원료 막힘 없는 CNT 연속합성 장치",
+      "title": "빛 잘 통하고 습기 막는 유연 투명전극",
       "url": "kist/2026-jbnu-partnering/assets/docs/T02_SMK.jpg",
-      "thumb": "kj-T02"
+      "thumb": "kist/2026-jbnu-partnering/assets/img/kj-T02.jpg"
     },
     {
       "p": "kist-jbnu-partnering-2026",
       "no": "T03",
-      "field": "탄소복합소재",
+      "field": "이차전지",
       "inst": "KIST 전북분원",
-      "title": "전도도 3.3배 높인 질소 도핑 탄소",
+      "title": "폐아라미드로 만든 고방열 복합체",
       "url": "kist/2026-jbnu-partnering/assets/docs/T03_SMK.jpg",
       "thumb": "kj-T03"
     },
@@ -401,16 +401,16 @@ window.DARAE = {
       "no": "T04",
       "field": "이차전지",
       "inst": "KIST 전북분원",
-      "title": "폐아라미드로 만든 고방열 복합체",
+      "title": "BNNT 불순물 잡는 초간단 정제법",
       "url": "kist/2026-jbnu-partnering/assets/docs/T04_SMK.jpg",
       "thumb": "kj-T04"
     },
     {
       "p": "kist-jbnu-partnering-2026",
       "no": "T05",
-      "field": "이차전지",
+      "field": "탄소복합소재",
       "inst": "KIST 전북분원",
-      "title": "BNNT 불순물 잡는 초간단 정제법",
+      "title": "원료 막힘 없는 CNT 연속합성 장치",
       "url": "kist/2026-jbnu-partnering/assets/docs/T05_SMK.jpg",
       "thumb": "kj-T05"
     },
@@ -419,7 +419,7 @@ window.DARAE = {
       "no": "T06",
       "field": "탄소복합소재",
       "inst": "KIST 전북분원",
-      "title": "구리보다 가볍고 전류 큰 섬유 전선",
+      "title": "빈틈 메운 초강력 CNT 복합섬유",
       "url": "kist/2026-jbnu-partnering/assets/docs/T06_SMK.jpg",
       "thumb": "kj-T06"
     },
@@ -435,9 +435,9 @@ window.DARAE = {
     {
       "p": "kist-jbnu-partnering-2026",
       "no": "T08",
-      "field": "이차전지",
-      "inst": "전북대학교",
-      "title": "제철소 부생가스로 바로 발전하는 SOFC",
+      "field": "탄소복합소재",
+      "inst": "KIST 전북분원",
+      "title": "산화그래핀이 메운 고강도 CNT 섬유",
       "url": "kist/2026-jbnu-partnering/assets/docs/T08_SMK.jpg",
       "thumb": "kj-T08"
     },
@@ -446,7 +446,7 @@ window.DARAE = {
       "no": "T09",
       "field": "탄소복합소재",
       "inst": "KIST 전북분원",
-      "title": "붕소·질소 동시도핑 고전도 CNT 섬유",
+      "title": "10만 번 충전에도 끄떡없는 섬유 전극",
       "url": "kist/2026-jbnu-partnering/assets/docs/T09_SMK.jpg",
       "thumb": "kj-T09"
     },
@@ -455,16 +455,16 @@ window.DARAE = {
       "no": "T10",
       "field": "탄소복합소재",
       "inst": "KIST 전북분원",
-      "title": "산화그래핀이 메운 고강도 CNT 섬유",
+      "title": "붕소·질소 동시도핑 고전도 CNT 섬유",
       "url": "kist/2026-jbnu-partnering/assets/docs/T10_SMK.jpg",
       "thumb": "kj-T10"
     },
     {
       "p": "kist-jbnu-partnering-2026",
       "no": "T11",
-      "field": "이차전지",
-      "inst": "전북대학교",
-      "title": "메탄에서 수소 뽑고 담는 Mg 합금",
+      "field": "탄소복합소재",
+      "inst": "KIST 전북분원",
+      "title": "전도도 3.3배 높인 질소 도핑 탄소",
       "url": "kist/2026-jbnu-partnering/assets/docs/T11_SMK.jpg",
       "thumb": "kj-T11"
     },
@@ -472,26 +472,26 @@ window.DARAE = {
       "p": "kist-jbnu-partnering-2026",
       "no": "T12",
       "field": "탄소복합소재",
-      "inst": "전북대학교",
-      "title": "100% PP 초경량 자기강화복합재",
+      "inst": "KIST 전북분원",
+      "title": "구리보다 가볍고 전류 큰 섬유 전선",
       "url": "kist/2026-jbnu-partnering/assets/docs/T12_SMK.jpg",
       "thumb": "kj-T12"
     },
     {
       "p": "kist-jbnu-partnering-2026",
       "no": "T13",
-      "field": "탄소복합소재",
+      "field": "이차전지",
       "inst": "전북대학교",
-      "title": "곡면까지 감싸는 BNNT 중성자 차폐막",
+      "title": "제철소 부생가스로 바로 발전하는 SOFC",
       "url": "kist/2026-jbnu-partnering/assets/docs/T13_SMK.jpg",
       "thumb": "kj-T13"
     },
     {
       "p": "kist-jbnu-partnering-2026",
       "no": "T14",
-      "field": "탄소복합소재",
+      "field": "이차전지",
       "inst": "전북대학교",
-      "title": "분산제 없이 방사선으로 푸는 CNT",
+      "title": "폐배터리 가루로 새 양극재 직행",
       "url": "kist/2026-jbnu-partnering/assets/docs/T14_SMK.jpg",
       "thumb": "kj-T14"
     },
@@ -500,16 +500,16 @@ window.DARAE = {
       "no": "T15",
       "field": "이차전지",
       "inst": "전북대학교",
-      "title": "296% 늘어나는 신축성 분리막",
+      "title": "메탄에서 수소 뽑고 담는 Mg 합금",
       "url": "kist/2026-jbnu-partnering/assets/docs/T15_SMK.jpg",
       "thumb": "kj-T15"
     },
     {
       "p": "kist-jbnu-partnering-2026",
       "no": "T16",
-      "field": "탄소복합소재",
-      "inst": "KIST 전북분원",
-      "title": "10만 번 충전에도 끄떡없는 섬유 전극",
+      "field": "이차전지",
+      "inst": "전북대학교",
+      "title": "296% 늘어나는 신축성 분리막",
       "url": "kist/2026-jbnu-partnering/assets/docs/T16_SMK.jpg",
       "thumb": "kj-T16"
     },
@@ -518,7 +518,7 @@ window.DARAE = {
       "no": "T17",
       "field": "이차전지",
       "inst": "전북대학교",
-      "title": "폐배터리 가루로 새 양극재 직행",
+      "title": "불길 늦추는 에어로겔 배터리 케이스",
       "url": "kist/2026-jbnu-partnering/assets/docs/T17_SMK.jpg",
       "thumb": "kj-T17"
     },
@@ -527,7 +527,7 @@ window.DARAE = {
       "no": "T18",
       "field": "탄소복합소재",
       "inst": "전북대학교",
-      "title": "400℃도 견디는 CNT 편광필름",
+      "title": "100% PP 초경량 자기강화복합재",
       "url": "kist/2026-jbnu-partnering/assets/docs/T18_SMK.jpg",
       "thumb": "kj-T18"
     },
@@ -536,36 +536,36 @@ window.DARAE = {
       "no": "T19",
       "field": "탄소복합소재",
       "inst": "전북대학교",
-      "title": "50배 싼 카본블랙 스마트 광셔터",
+      "title": "곡면까지 감싸는 BNNT 중성자 차폐막",
       "url": "kist/2026-jbnu-partnering/assets/docs/T19_SMK.jpg",
       "thumb": "kj-T19"
     },
     {
       "p": "kist-jbnu-partnering-2026",
       "no": "T20",
-      "field": "이차전지",
+      "field": "탄소복합소재",
       "inst": "전북대학교",
-      "title": "불길 늦추는 에어로겔 배터리 케이스",
+      "title": "분산제 없이 방사선으로 푸는 CNT",
       "url": "kist/2026-jbnu-partnering/assets/docs/T20_SMK.jpg",
       "thumb": "kj-T20"
     },
     {
       "p": "kist-jbnu-partnering-2026",
       "no": "T21",
-      "field": "이차전지",
-      "inst": "KIST 전북분원",
-      "title": "OLED 수명 늘리는 초박막 봉지필름",
+      "field": "탄소복합소재",
+      "inst": "전북대학교",
+      "title": "50배 싼 카본블랙 스마트 광셔터",
       "url": "kist/2026-jbnu-partnering/assets/docs/T21_SMK.jpg",
-      "thumb": "kist/2026-jbnu-partnering/assets/img/kj-T21.jpg"
+      "thumb": "kj-T21"
     },
     {
       "p": "kist-jbnu-partnering-2026",
       "no": "T22",
-      "field": "이차전지",
-      "inst": "KIST 전북분원",
-      "title": "빛 잘 통하고 습기 막는 유연 투명전극",
+      "field": "탄소복합소재",
+      "inst": "전북대학교",
+      "title": "400℃도 견디는 CNT 편광필름",
       "url": "kist/2026-jbnu-partnering/assets/docs/T22_SMK.jpg",
-      "thumb": "kist/2026-jbnu-partnering/assets/img/kj-T22.jpg"
+      "thumb": "kj-T22"
     },
     {
       "p": "kribb-bioresource-2026",
