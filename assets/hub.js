@@ -8,6 +8,8 @@
   var WEEK = '일월화수목금토';
   function $(id) { return document.getElementById(id); }
   function thumbSrc(n) { return D.img(n, 'thumbs', ROOT); }
+  /* 보는 사람 컴퓨터의 시간대와 상관없이 한국 날짜 기준으로 D-day 계산 */
+  var KST0 = new Date(TODAY.toLocaleDateString('en-CA', { timeZone: 'Asia/Seoul' }) + 'T00:00:00+09:00');
   function dateOf(p) { return p.date ? new Date(p.date + 'T' + (p.time || '23:59') + ':00+09:00') : null; }
 
   /* ---------- 다음 행사 (오늘 이후 가장 가까운 행사, 없으면 가장 최근 행사) ---------- */
@@ -24,7 +26,7 @@
     $('mosaic').innerHTML = (p.mosaic || [p.thumb]).map(function (n) { return '<img src="' + thumbSrc(n) + '" alt="">'; }).join('') +
       '<div class="dday" id="dday"></div>';
     $('mosaic').style.gridTemplateColumns = 'repeat(' + (p.mosaic ? p.mosaic.length : 1) + ',1fr)';
-    var days = Math.ceil((new Date(p.date + 'T00:00:00+09:00') - new Date(TODAY.toDateString())) / 864e5);
+    var days = Math.round((new Date(p.date + 'T00:00:00+09:00') - KST0) / 864e5);
     $('dday').textContent = !isNext ? 'DONE' : days > 0 ? 'D-' + days : 'D-DAY';
     $('next-kind').textContent = (isNext ? 'Next Event · ' : 'Latest Event · ') + (p.kind || '행사');
     $('next-title').textContent = p.title;
@@ -75,7 +77,7 @@
   /* 진행 중: 날짜가 오늘 이후인 행사(행사일)·수요조사(마감일) */
   function live(p) {
     if (!p.date || (p.type !== 'event' && p.type !== 'survey')) return '';
-    var d = Math.ceil((new Date(p.date + 'T00:00:00+09:00') - new Date(TODAY.toDateString())) / 864e5);
+    var d = Math.round((new Date(p.date + 'T00:00:00+09:00') - KST0) / 864e5);
     if (d < 0) return '';
     var dd = d === 0 ? 'D-DAY' : 'D-' + d;
     return p.type === 'survey' ? '진행중 · 마감 ' + dd : '진행중 · ' + dd;
