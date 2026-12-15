@@ -1,6 +1,6 @@
 /* =========================================================
    다래 실적 대장 — 자동 생성 파일, 직접 고치지 마세요.
-   2026-12-07 · 사업 13건 · SMK 37건
+   2026-12-15 · 사업 14건 · SMK 37건
 
    새 사업은 해당 기관 저장소의 사업 폴더에 project.json 을 넣으면 자동으로 반영됩니다.
    기관·종류 설정은 data/config.json, 깃허브 폴더가 없는 사업은 data/local.json
@@ -137,6 +137,21 @@ window.DARAE = {
       "place": "코엑스 308호",
       "thumb": "kist-connect",
       "url": "kist/2026-battery-briefing/"
+    },
+    {
+      "id": "etri-ts-vol13",
+      "year": 2026,
+      "type": "news",
+      "org": [
+        "etri"
+      ],
+      "series": "etri-tech-series-2026",
+      "order": 13,
+      "issue": "Vol.13",
+      "title": "사업화 유망기술 14선",
+      "techs": 14,
+      "url": "etri/2026-tech-series/vol13-special-edition/",
+      "thumb": "etri/2026-tech-series/vol13-special-edition/thumb.jpg"
     },
     {
       "id": "etri-ts-vol10",
